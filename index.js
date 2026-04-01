@@ -8,4 +8,4 @@ if(isNaN(value) || value === '') {
 };
     
 }
-document.getElementById('calculate').addEvenListener('click', calculateSquare);
+document.getElementById('calculate').addEventListener('click', calculateSquare);
